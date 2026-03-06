@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Stopwatch | PRODIGY_WD_02</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=JetBrains+Mono:wght@500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="stopwatch-card">
+            <div class="header">
+                <h1>STOPWATCH</h1>
+                <p>Track your progress with precision.</p>
+            </div>
+
+            <div class="display-container">
+                <div class="outer-circle">
+                    <div class="inner-circle">
+                        <div id="display" class="time-display">00:00:00.00</div>
+                    </div>
+                    <svg class="progress-ring" width="300" height="300">
+                        <circle class="progress-ring__circle" stroke="#6366f1" stroke-width="8" fill="transparent"
+                            r="140" cx="150" cy="150" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="lapBtn" class="btn btn-secondary" disabled>Lap</button>
+                <div class="main-controls">
+                    <button id="startBtn" class="btn btn-primary">Start</button>
+                    <button id="pauseBtn" class="btn btn-warning" style="display: none;">Pause</button>
+                </div>
+                <button id="resetBtn" class="btn btn-danger" disabled>Reset</button>
+            </div>
+
+            <div class="laps-container">
+                <div class="laps-header">
+                    <span>Lap</span>
+                    <span>Lap Time</span>
+                    <span>Total Time</span>
+                </div>
+                <ul id="lapsList" class="laps-list">
+                    <!-- Laps will be added here -->
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>

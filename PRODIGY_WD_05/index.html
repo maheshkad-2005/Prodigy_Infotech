@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast | Modern Weather App</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <div class="search-box">
+            <i data-lucide="map-pin" class="pin-icon"></i>
+            <input type="text" id="cityInput" placeholder="Enter city name..." spellcheck="false">
+            <button id="searchBtn"><i data-lucide="search"></i></button>
+        </div>
+
+        <div class="weather-card" id="weatherContent">
+            <div class="location">
+                <h2 id="cityName">London</h2>
+                <p id="dateTime">Monday, 12 June</p>
+            </div>
+
+            <div class="main-info">
+                <div class="weather-icon-container">
+                    <img id="weatherIcon" src="https://openweathermap.org/img/wn/10d@4x.png" alt="Weather Icon">
+                </div>
+                <div class="temp-container">
+                    <h1 id="temp">24°C</h1>
+                    <p id="description">Cloudy Skies</p>
+                </div>
+            </div>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <i data-lucide="droplets"></i>
+                    <div class="detail-text">
+                        <span id="humidity">45%</span>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i data-lucide="wind"></i>
+                    <div class="detail-text">
+                        <span id="windSpeed">12 km/h</span>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i data-lucide="thermometer"></i>
+                    <div class="detail-text">
+                        <span id="feelsLike">26°C</span>
+                        <p>Feels Like</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i data-lucide="eye"></i>
+                    <div class="detail-text">
+                        <span id="visibility">10 km</span>
+                        <p>Visibility</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="loader" class="loader">
+            <div class="spinner"></div>
+        </div>
+
+        <div id="errorMsg" class="error-msg">
+            <i data-lucide="alert-circle"></i>
+            <p>City not found. Please try again.</p>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
